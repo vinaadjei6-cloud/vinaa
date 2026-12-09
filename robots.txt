@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://plumbnet.vercel.app/sitemap.xml
+Sitemap: https://plumbnet.netlify.app/sitemap.xml
