@@ -4,104 +4,90 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="0HbvH3y8K9LVNw4N03w8s2Kt68m1pDJk0kqI4JJmb9I" />
-<meta name="description" content="David Adjei - Over two decades in both traditional and modern plumbing services. CEO PlumbNet Engineering, Accra. Sales, Installation & Maintenance.">
-<title>David Adjei - Plumber & CEO of PlumbNet Engineering | Accra</title>
+<meta name="description" content="PlumbNet H2O Engineering - Over two decades in both traditional and modern plumbing services in Accra. Sales, Installation & Maintenance.">
+<title>PlumbNet H2O Engineering | Sales, Installation & Maintenance | Accra</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
   body{background:#f4f6f8;color:#222}
-  header{background:#0a4a7a;color:white;padding:20px;text-align:center}
-  header h1{font-size:28px}
-  header p{margin-top:5px;opacity:0.9}
+  header{background: linear-gradient(rgba(10,74,122,0.88), rgba(10,74,122,0.88)), url('logo.png');background-size:cover;background-position:center;color:white;padding:32px 20px;text-align:center;min-height:160px;display:flex;flex-direction:column;justify-content:center}
+  header h1{font-size:30px} header h1 span{color:#7dd3ff} header p{margin-top:6px;opacity:.95}
   nav{background:#083a61;padding:10px;text-align:center;position:sticky;top:0;z-index:99;display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
   nav button{background:transparent;color:white;border:none;padding:8px 12px;border-radius:20px;font-weight:bold;font-size:14px;cursor:pointer}
   nav button.active{background:#25D366;color:white}
-  .page{display:none;padding-bottom:20px}
-  .page.active{display:block}
-  .hero{background:#fff;padding:20px;text-align:center}
-  .hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #0a4a7a}
+  .page{display:none;padding-bottom:20px} .page.active{display:block}
+  .hero{background:#fff;padding:20px;text-align:center} .hero img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid #0a4a7a}
   .badge{background:#e6f2ff;color:#0a4a7a;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:bold;display:inline-block;margin:2px}
   .services{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .card{background:white;padding:15px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,0.08);text-align:center}
-  .card span{font-size:30px}
-  .card h3{font-size:16px;margin:8px 0 4px}
-  .card p{font-size:13px;color:#666}
-  .box{background:white;margin:0 20px 20px;padding:20px;border-radius:12px}
-  .box h3{margin-bottom:12px}
+  .card{background:white;padding:15px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);text-align:center} .card span{font-size:30px} .card h3{font-size:16px;margin:8px 0 4px} .card p{font-size:13px;color:#666}
+  .box{background:white;margin:0 20px 20px;padding:20px;border-radius:12px} .box h3{margin-bottom:12px}
   label{font-size:14px;font-weight:bold;display:block;margin-top:12px}
   select, input, textarea{width:100%;padding:11px;margin-top:5px;border:1px solid #ccc;border-radius:8px;font-size:15px}
-  #result{background:#e6f7e6;padding:12px;border-radius:8px;margin-top:15px;font-weight:bold;text-align:center;display:none}
+  #result{background:#e6f7e6;padding:14px;border-radius:8px;margin-top:15px;font-weight:bold;display:none;line-height:1.6}
+  .success{background:#e6f7e6;border:2px solid #25D366;padding:15px;border-radius:10px;text-align:center;font-weight:bold;display:none;margin-top:15px;line-height:1.6}
   .btn-whatsapp{display:block;background:#25D366;color:white;text-align:center;padding:15px;margin:20px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none}
   .btn-call{display:block;background:#0a4a7a;color:white;text-align:center;padding:14px;margin:0 20px 10px;border-radius:50px;font-size:16px;font-weight:bold;text-decoration:none}
   .btn-email{display:block;background:#fff;color:#0a4a7a;text-align:center;padding:14px;margin:0 20px 20px;border-radius:50px;font-size:16px;font-weight:bold;text-decoration:none;border:2px solid #0a4a7a}
   .btn-book{width:100%;padding:14px;margin-top:15px;background:#25D366;color:white;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer}
   .btn-apply{width:100%;padding:14px;margin-top:15px;background:#0a4a7a;color:white;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer}
-  .social{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap}
-  .social a{background:#0a4a7a;color:white;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:bold;text-decoration:none}
-  .reviews{background:white;margin:0 20px 20px;padding:20px;border-radius:12px}
-  .reviews p{font-size:14px;margin-bottom:10px;font-style:italic}
-  footer{text-align:center;padding:20px;font-size:13px;color:#888}
+  .social{display:flex;gap:10px;justify-content:center;margin-top:12px;flex-wrap:wrap} .social a{background:#0a4a7a;color:white;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:bold;text-decoration:none}
+  .reviews{background:white;margin:0 20px 20px;padding:20px;border-radius:12px} .reviews p{font-size:14px;margin-bottom:10px;font-style:italic}
+  footer{text-align:center;padding:20px;font-size:13px;color:#888;line-height:1.6}
+  /* Hide Netlify badge */
+  a[href*="netlify"]{display:none !important}
 </style>
 </head>
 <body>
 
 <header>
-  <h1>DAVID ADJEI</h1>
-  <p>CEO - PlumbNet Engineering • Sales • Installation • Maintenance</p>
+  <h1>PLUMBNET <span>H2O</span> ENGINEERING</h1>
+  <p>Sales • Installation • Maintenance</p>
+  <p style="font-size:13px;margin-top:6px">David Adjei - CEO</p>
 </header>
 
-<!-- MENU - TABS, NOT SCROLL -->
 <nav>
   <button onclick="showPage('home',this)" class="active">Home</button>
-  <button onclick="showPage('about',this)">About David</button>
+  <button onclick="showPage('about',this)">About Company</button>
   <button onclick="showPage('services',this)">Services</button>
   <button onclick="showPage('book',this)">Book</button>
   <button onclick="showPage('apply',this)">Apply</button>
 </nav>
 
-<!-- ============ PAGE 1: HOME ============ -->
 <div id="home" class="page active">
   <div class="hero">
-    <img src="https://via.placeholder.com/300x300?text=David+Adjei" alt="David Adjei">
-    <h2>David Adjei</h2>
+    <img src="logo.png" alt="PlumbNet H2O Engineering" onerror="this.src='https://via.placeholder.com/300x300?text=PlumbNet+H2O'">
+    <h2>PlumbNet H2O Engineering</h2>
     <span class="badge">✓ Over 20 Years Experience</span>
-    <span class="badge">✓ CEO, PLUMBNET LIMITED</span>
+    <span class="badge">✓ PLUMBNET LIMITED</span>
     <span class="badge">✓ Accra, Ghana</span>
-    <p style="margin-top:10px">Plumber • Engineer • Entrepreneur</p>
+    <p style="margin-top:10px">Plumbing • Electrical • Solar • Borehole & Water Systems</p>
     <p style="margin-top:10px;font-weight:bold">Over Two Decades in Both Traditional & Modern Plumbing Services.</p>
     <p style="margin-top:6px">We <b>Sell, Install & Maintain</b> for Houses, Shops, Estates & Offices.</p>
     <div class="social">
       <a href="https://www.linkedin.com/in/david-adjei" target="_blank">LinkedIn ↗</a>
       <a href="https://www.facebook.com/KingDaveEkomepe" target="_blank">Facebook ↗</a>
-      <a href="https://www.facebook.com/plumbneteng" target="_blank">PlumbNet Engineering ↗</a>
+      <a href="https://www.facebook.com/plumbneteng" target="_blank">PlumbNet H2O ↗</a>
     </div>
   </div>
   <div class="box" style="background:#0a4a7a;color:white;text-align:center">
-    <h3 style="color:white">Why Choose PlumbNet?</h3>
+    <h3 style="color:white">Why Choose PlumbNet H2O?</h3>
     <p style="font-size:14px;line-height:1.6;margin-top:8px"><b>1. SALES</b> - Genuine pumps, tanks, heaters & fittings at fair prices.<br><br><b>2. INSTALLATION</b> - Installed neatly and correctly the first time.<br><br><b>3. MAINTENANCE</b> - We service, repair & maintain it for years.</p>
     <p style="font-size:13px;margin-top:12px;opacity:0.9">One Company. One Call. Complete Service.</p>
   </div>
-  <div class="reviews"><h3>What Customers Say</h3><p>"David fixed our hidden leak in 1 hour. Very neat work." - Ama, Dansoman</p><p>"He installed 3 water heaters for our hostel. Professional." - Mr. Mensah, Lapaz</p><p>"Affordable and honest. I recommend him." - Kofi, Kaneshie</p></div>
+  <div class="reviews"><h3>What Customers Say</h3><p>"They fixed our hidden leak in 1 hour. Very neat work." - Ama, Dansoman</p><p>"They installed 3 water heaters for our hostel. Professional." - Mr. Mensah, Lapaz</p><p>"Affordable and honest. I recommend them." - Kofi, Kaneshie</p></div>
 </div>
 
-<!-- ============ PAGE 2: ABOUT ============ -->
 <div id="about" class="page">
   <div class="box" style="border-left:5px solid #0a4a7a">
-    <h3>👤 About David Adjei</h3>
-    <p style="font-size:14px;line-height:1.7;color:#333">
-      David Adjei is a Ghanaian plumbing and engineering professional based in Accra, with <b>over two decades in both traditional and modern plumbing services.</b><br><br>
-      <b>Traditional:</b> Galvanized pipes, cast iron, old house piping, manual repairs - the systems many plumbers today can no longer fix.<br><br>
-      <b>Modern:</b> PPR & HDPE piping, borehole drilling, solar water heating, water treatment plants, electric pumps & smart systems.<br><br>
-      He is the <b>CEO of PlumbNet Engineering Services</b> and works with <b>PLUMBNET LIMITED</b> - a company known in Accra for clean, honest and affordable work.<br><br>
-      What started as plumbing has grown into full building services: <b>plumbing, electrical, solar, borehole & water systems, drainage and general construction.</b><br><br>
-      David believes in one simple rule: <b><i>"Do it right the first time, and treat the customer's house like your own."</i></b> That is why most of his customers come from referrals.
-    </p>
-    <p style="font-size:13px;margin-top:12px"><b>Also:</b> General Manager at Dansoman Sahara Down • Based in Dansoman, Accra</p>
+    <h3>🏢 About PlumbNet H2O Engineering</h3>
+    <p style="font-size:14px;line-height:1.7"> <b>PlumbNet H2O Engineering</b> is a Ghanaian building services company based in Dansoman, Accra, with <b>over two decades in both traditional and modern plumbing services.</b><br><br>What started as plumbing has grown into full building services: <b>plumbing, electrical, solar, borehole & water systems, drainage and general construction.</b><br><br><b>Our Promise:</b> We <b>Sell, Install & Maintain</b>. We don't just fix and leave. We supply genuine materials, install them correctly, and maintain them for years.</p>
   </div>
+  <div class="box"><h3>🏛️ Traditional + ✨ Modern - We Do Both</h3><p style="font-size:14px;line-height:1.7"><b>Traditional:</b> Galvanized pipes, cast iron, old house piping, manual repairs.<br><br><b>Modern:</b> PPR & HDPE piping, borehole drilling, solar water heating, water treatment plants, electric pumps & smart systems.</p></div>
+  <div class="box" style="background:#f0f7ff"><h3>⭐ Why Customers Trust PlumbNet H2O</h3><p style="font-size:14px;line-height:1.8"><b>1. Do It Right The First Time</b><br><b>2. Honest Pricing</b><br><b>3. Genuine Materials</b><br><b>4. One Company For Everything</b><br><b>5. We Come Back</b> - Maintenance and after-service.</p></div>
+  <div class="box"><h3>📍 Who We Serve</h3><p style="font-size:14px;line-height:1.7">Houses, Shops, Estates, Hostels, Schools, Churches & Offices across Accra.<br><br><b>Working Hours:</b> Mon - Sat 7am - 7pm • Sun Emergency Only<br><br><b>Founded & Led By:</b> David Adjei - CEO. Working with <b>PLUMBNET LIMITED</b>.</p></div>
 </div>
 
-<!-- ============ PAGE 3: SERVICES ============ -->
 <div id="services" class="page">
-  <div class="box"><h3>🛠️ What David & PlumbNet Do</h3><p style="font-size:14px;line-height:1.6">We <b>Sell, Install & Maintain</b> for Houses, Shops, Estates & Offices:</p></div>
+  <div class="box"><h3>🛠️ What PlumbNet H2O Does</h3><p>We <b>Sell, Install & Maintain</b> for Houses, Shops, Estates & Offices:</p></div>
   <h3 style="padding:0 20px">🏛️ Traditional Plumbing</h3>
   <div class="services">
     <div class="card"><span>🚰</span><h3>Leak Repair</h3><p>Hidden leaks, pipe bursts</p></div>
@@ -115,66 +101,78 @@
     <div class="card"><span>💦</span><h3>Water Treatment</h3><p>Filtration & clean water</p></div>
     <div class="card"><span>⚡</span><h3>Electrical</h3><p>Wiring & installations</p></div>
     <div class="card"><span>☀️</span><h3>Solar</h3><p>Solar power & heating</p></div>
-    <div class="card"><span>🕳️</span><h3>Drainage</h3><p>Drains, sewers & unblocking</p></div>
+    <div class="card"><span>🕳️</span><h3>Drainage</h3><p>Drains, sewers</p></div>
     <div class="card"><span>🏗️</span><h3>Construction</h3><p>General construction</p></div>
     <div class="card"><span>🔥</span><h3>Water Heater</h3><p>Sales, install & maintenance</p></div>
   </div>
 </div>
 
-<!-- ============ PAGE 4: BOOK ============ -->
+<!-- BOOK - NOW SENDS TO EMAIL + EXCEL -->
 <div id="book" class="page">
   <div class="box">
     <h3>Quick Price Estimator</h3>
+    <p style="font-size:13px;color:#666">Guide only. Final price after inspection. Transport charged separately.</p>
     <label>What do you need?</label>
     <select id="job"><option value="150">Fix Leaking Pipe - from GH¢150</option><option value="350">Install WC / Toilet - from GH¢350</option><option value="300">Install Water Heater - from GH¢300</option><option value="500">Full Bathroom Piping - from GH¢500</option><option value="800">Borehole + Pump Setup - from GH¢800</option></select>
-    <label>Location in Accra</label>
-    <select id="area"><option value="0">Dansoman / Kaneshie / Lapaz - No extra</option><option value="50">East Legon / Spintex - + GH¢50 transport</option><option value="80">Kasoa / Weija - + GH¢80 transport</option></select>
+    <label>Your Location - Transport Fare</label>
+    <select id="area"><option value="0">Dansoman / Kaneshie / Lapaz - GH¢0 transport</option><option value="50">East Legon / Spintex / Madina - GH¢50 transport</option><option value="80">Kasoa / Weija / Achimota - GH¢80 transport</option><option value="120">Tema / Adenta / Pokuase - GH¢120 transport</option></select>
     <div id="result"></div>
-    <button onclick="calculate()" style="width:100%;padding:12px;margin-top:12px;background:#0a4a7a;color:white;border:none;border-radius:8px;font-weight:bold">Check Price</button>
+    <button onclick="calculate()" style="width:100%;padding:12px;margin-top:12px;background:#0a4a7a;color:white;border:none;border-radius:8px;font-weight:bold">Check Price Breakdown</button>
+    <p style="font-size:12px;color:#888;margin-top:10px;text-align:center">Materials NOT included.</p>
   </div>
+
   <div class="box" style="border:2px solid #25D366">
-    <h3>📅 Book David for a Date</h3>
-    <p style="font-size:13px;color:#666">Fill this form, it will send to David on WhatsApp.</p>
-    <label>Your Name *</label><input type="text" id="bName" placeholder="e.g. Ama Serwaa">
-    <label>Your Phone Number *</label><input type="tel" id="bPhone" placeholder="e.g. 024 123 4567">
-    <label>What work do you need? *</label>
-    <select id="bService"><option>Sales - Buy Pump / Tank / Heater</option><option>Installation - New Installation</option><option>Maintenance / Repair</option><option>Fix Leaking Pipe</option><option>Install WC / Toilet</option><option>Borehole Drilling</option><option>Water Treatment</option><option>Electrical Work</option><option>Solar Installation</option><option>Drainage / Construction</option><option>Other - I will explain</option></select>
-    <label>Preferred Date *</label><input type="date" id="bDate">
-    <label>Preferred Time *</label><select id="bTime"><option>Morning (7am - 11am)</option><option>Afternoon (12pm - 4pm)</option><option>Evening (4pm - 7pm)</option><option>Emergency - Come Now</option></select>
-    <label>Your Location / Address *</label><input type="text" id="bLocation" placeholder="e.g. Dansoman, Near Keep Fit">
-    <label>Describe the problem (optional)</label><textarea id="bDesc" rows="3" placeholder="e.g. Water is leaking under my sink..."></textarea>
-    <button class="btn-book" onclick="bookNow()">Book on WhatsApp →</button>
+    <h3>📅 Book PlumbNet H2O</h3>
+    <p style="font-size:13px;color:#666">Fill and press Send. We will get it by email.</p>
+    <form name="book" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return handleBook(event)">
+      <input type="hidden" name="form-name" value="book">
+      <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+      <label>Your Name *</label><input type="text" name="name" id="bName" required placeholder="e.g. Ama Serwaa">
+      <label>Your Phone Number *</label><input type="tel" name="phone" id="bPhone" required placeholder="e.g. 024 123 4567">
+      <label>What work do you need? *</label>
+      <select name="service" id="bService"><option>Sales - Buy Pump / Tank / Heater</option><option>Installation - New Installation</option><option>Maintenance / Repair</option><option>Fix Leaking Pipe</option><option>Install WC / Toilet</option><option>Borehole Drilling</option><option>Water Treatment</option><option>Electrical Work</option><option>Solar Installation</option><option>Drainage / Construction</option><option>Other</option></select>
+      <label>Preferred Date *</label><input type="date" name="date" id="bDate" required>
+      <label>Preferred Time *</label><select name="time" id="bTime"><option>Morning (7am - 11am)</option><option>Afternoon (12pm - 4pm)</option><option>Evening (4pm - 7pm)</option><option>Emergency - Come Now</option></select>
+      <label>Your Location / Address *</label><input type="text" name="location" id="bLocation" required placeholder="e.g. Dansoman, Near Keep Fit">
+      <label>Describe the problem</label><textarea name="details" id="bDesc" rows="3" placeholder="e.g. Water is leaking under my sink..."></textarea>
+      <button type="submit" class="btn-book" id="bookBtn">Send Booking →</button>
+      <div class="success" id="bookSuccess">✅ Sent! Thank you.<br>PlumbNet H2O has received your booking and will call you soon.</div>
+    </form>
+    <p style="font-size:12px;color:#888;text-align:center;margin-top:10px">Or WhatsApp us if urgent: <a href="https://wa.me/233244993997">024 499 3997</a></p>
   </div>
 </div>
 
-<!-- ============ PAGE 5: APPLY ============ -->
+<!-- APPLY - NOW SENDS TO EMAIL + EXCEL -->
 <div id="apply" class="page">
   <div class="box" style="border:2px solid #0a4a7a;background:#f0f7ff">
-    <h3>💼 Want to Work With David? Apply Here</h3>
-    <p style="font-size:13px;color:#444;line-height:1.6">Are you a plumber, electrician, borehole technician, helper / apprentice, driver or office support? PlumbNet is always looking for honest, hardworking people. Fill this form - it will go to David on WhatsApp.</p>
-    <label>Your Full Name *</label><input type="text" id="aName" placeholder="e.g. Kwame Mensah">
-    <label>Your Phone / WhatsApp *</label><input type="tel" id="aPhone" placeholder="e.g. 024 123 4567">
-    <label>Your Location *</label><input type="text" id="aLocation" placeholder="e.g. Dansoman, Accra">
-    <label>What job are you applying for? *</label>
-    <select id="aRole"><option>Plumber</option><option>Plumber Apprentice / Helper</option><option>Electrician</option><option>Solar  Technician</option><option>Borehole/ Water Treatment Technician</option><option>Other</option></select>
-    <label>Years of Experience</label><select id="aExp"><option>Less than 1 year</option><option>1 - 3 years</option><option>3 - 5 years</option><option>5+ years</option><option>10+ years</option></select>
-    <label>Tell David about yourself & your skills *</label><textarea id="aMsg" rows="4" placeholder="e.g. I have worked on house piping for 3 years..."></textarea>
-    <button class="btn-apply" onclick="applyNow()">Send Application to David →</button>
+    <h3>💼 Want to Work With PlumbNet H2O? Apply Here</h3>
+    <p style="font-size:13px;color:#444;line-height:1.6">We are currently accepting applications for these roles only:</p>
+    <ul style="font-size:13px;margin:10px 0 10px 18px;line-height:1.7">
+      <li><b>Plumber</b></li><li><b>Plumber Apprentice / Helper</b></li><li><b>Electrician</b></li><li><b>Solar Technician</b></li><li><b>Borehole / Water Treatment Technician</b></li><li><b>Office / Customer Support</b></li>
+    </ul>
+    <form name="apply" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return handleApply(event)">
+      <input type="hidden" name="form-name" value="apply">
+      <p style="display:none"><label>Don't fill: <input name="bot-field"></label></p>
+      <label>Your Full Name *</label><input type="text" name="name" id="aName" required placeholder="e.g. Kwame Mensah">
+      <label>Your Phone / WhatsApp *</label><input type="tel" name="phone" id="aPhone" required placeholder="e.g. 024 123 4567">
+      <label>Your Location *</label><input type="text" name="location" id="aLocation" required placeholder="e.g. Dansoman, Accra">
+      <label>What job are you applying for? *</label>
+      <select name="role" id="aRole"><option>Plumber</option><option>Plumber Apprentice / Helper</option><option>Electrician</option><option>Solar Technician</option><option>Borehole / Water Treatment Technician</option><option>Office / Customer Support</option></select>
+      <label>Years of Experience</label><select name="experience" id="aExp"><option>Less than 1 year</option><option>1 - 3 years</option><option>3 - 5 years</option><option>5+ years</option><option>10+ years</option></select>
+      <label>Tell us about yourself & your skills *</label><textarea name="message" id="aMsg" rows="4" required placeholder="e.g. I have worked on house piping for 3 years..."></textarea>
+      <button type="submit" class="btn-apply" id="applyBtn">Send Application →</button>
+      <div class="success" id="applySuccess">✅ Sent! Thank you.<br>PlumbNet H2O has received your application. We will contact you if shortlisted.</div>
+    </form>
     <p style="font-size:12px;color:#888;text-align:center;margin-top:8px">Or email your CV to plumbnet10@gmail.com</p>
   </div>
 </div>
 
-<a class="btn-whatsapp" href="https://wa.me/233244993997?text=Hello%20David,%20I%20found%20your%20website.%20I%20need%20a%20plumber.">Chat David on WhatsApp 💬 - 024 499 3997</a>
+<a class="btn-whatsapp" href="https://wa.me/233244993997?text=Hello%20PlumbNet%20H2O,%20I%20found%20your%20website.">Chat on WhatsApp 💬 - 024 499 3997</a>
 <a class="btn-call" href="tel:+233244833576">📞 Call 024 483 3576</a>
 <a class="btn-call" href="tel:+233244993997">📞 Call 024 499 3997</a>
 <a class="btn-email" href="mailto:plumbnet10@gmail.com">✉️ Email: plumbnet10@gmail.com</a>
 
-<footer>
-  David Adjei • CEO, PlumbNet Engineering • Accra, Ghana<br>
-  Sales, Installation & Maintenance • Over 20 Years Experience<br>
-  Working Hours: Mon - Sat 7am - 7pm • Sun Emergency Only<br>
-  Email: plumbnet10@gmail.com
-</footer>
+<footer>PlumbNet H2O Engineering • Accra, Ghana<br>Sales, Installation & Maintenance • Over 20 Years Experience<br>Working Hours: Mon - Sat 7am - 7pm • Sun Emergency Only<br>Email: plumbnet10@gmail.com • CEO: David Adjei</footer>
 
 <script>
 function showPage(id, btn){
@@ -186,38 +184,33 @@ function showPage(id, btn){
 }
 function calculate(){
   let job = parseInt(document.getElementById('job').value);
+  let jobText = document.getElementById('job').options[document.getElementById('job').selectedIndex].text;
   let area = parseInt(document.getElementById('area').value);
+  let areaText = document.getElementById('area').options[document.getElementById('area').selectedIndex].text;
   let total = job + area;
   let result = document.getElementById('result');
   result.style.display = 'block';
-  result.innerText = 'Estimated: GH¢' + total + ' - GH¢' + (total + 150) + ' (Final price after inspection)';
+  result.innerHTML = 'Work: ' + jobText + '<br>Transport: ' + areaText + '<br><hr>Estimated Total: <b>GH¢' + total + ' - GH¢' + (total + 150) + '</b><br><span style="font-weight:normal;font-size:13px">Materials NOT included. Final price after inspection.</span>';
 }
-function bookNow(){
-  let name = document.getElementById('bName').value;
-  let phone = document.getElementById('bPhone').value;
-  let service = document.getElementById('bService').value;
-  let date = document.getElementById('bDate').value;
-  let time = document.getElementById('bTime').value;
-  let location = document.getElementById('bLocation').value;
-  let desc = document.getElementById('bDesc').value;
-  if(!name || !phone || !date || !location){ alert('Please fill Name, Phone, Date and Location'); return; }
-  let davidNumber = '233244993997';
-  let message = `Hello David, I want to book plumbing work.%0A%0A` + `Name: ${name}%0A` + `Phone: ${phone}%0A` + `Service: ${service}%0A` + `Date: ${date}%0A` + `Time: ${time}%0A` + `Location: ${location}%0A` + `Details: ${desc}`;
-  window.open(`https://wa.me/${davidNumber}?text=${message}`, '_blank');
+// NEW: Send to Netlify - shows Sent, no WhatsApp needed
+function handleBook(e){
+  e.preventDefault();
+  let btn = document.getElementById('bookBtn'); btn.innerText = 'Sending...'; btn.disabled = true;
+  let form = e.target; let data = new FormData(form);
+  fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: new URLSearchParams(data).toString()})
+  .then(()=>{ document.getElementById('bookSuccess').style.display='block'; form.reset(); btn.innerText='Send Booking →'; btn.disabled=false; })
+  .catch(()=>{ alert('Network error, please WhatsApp us on 024 499 3997'); btn.innerText='Send Booking →'; btn.disabled=false; });
+  return false;
 }
-function applyNow(){
-  let name = document.getElementById('aName').value;
-  let phone = document.getElementById('aPhone').value;
-  let loc = document.getElementById('aLocation').value;
-  let role = document.getElementById('aRole').value;
-  let exp = document.getElementById('aExp').value;
-  let msg = document.getElementById('aMsg').value;
-  if(!name || !phone || !loc || !msg){ alert('Please fill Name, Phone, Location and About Yourself'); return; }
-  let davidNumber = '233244993997';
-  let message = `Hello David, I want to APPLY to work with PlumbNet.%0A%0A` + `Name: ${name}%0A` + `Phone: ${phone}%0A` + `Location: ${loc}%0A` + `Role: ${role}%0A` + `Experience: ${exp}%0A` + `About Me: ${msg}`;
-  window.open(`https://wa.me/${davidNumber}?text=${message}`, '_blank');
+function handleApply(e){
+  e.preventDefault();
+  let btn = document.getElementById('applyBtn'); btn.innerText = 'Sending...'; btn.disabled = true;
+  let form = e.target; let data = new FormData(form);
+  fetch('/', {method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body: new URLSearchParams(data).toString()})
+  .then(()=>{ document.getElementById('applySuccess').style.display='block'; form.reset(); btn.innerText='Send Application →'; btn.disabled=false; })
+  .catch(()=>{ alert('Network error, please email plumbnet10@gmail.com'); btn.innerText='Send Application →'; btn.disabled=false; });
+  return false;
 }
 </script>
-
 </body>
 </html>
