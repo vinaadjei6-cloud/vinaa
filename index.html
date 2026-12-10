@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="0HbvH3y8K9LVNw4N03w8s2Kt68m1pDJk0kqI4JJmb9I" />
-<title>David Adjei - Professional Plumber in Accra</title>
+<meta name="description" content="David Adjei - Professional Plumber in Accra with over 20 years experience. Borehole drilling, water treatment, leak repair, WC installation. Call 0244833576">
+<title>David Adjei - Professional Plumber in Accra | PlumbNet</title>
 <style>
   *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
   body{background:#f4f6f8;color:#222}
@@ -26,7 +27,8 @@
   select, input, textarea{width:100%;padding:11px;margin-top:5px;border:1px solid #ccc;border-radius:8px;font-size:15px}
   #result{background:#e6f7e6;padding:12px;border-radius:8px;margin-top:15px;font-weight:bold;text-align:center;display:none}
   .btn-whatsapp{display:block;background:#25D366;color:white;text-align:center;padding:15px;margin:20px;border-radius:50px;font-size:18px;font-weight:bold;text-decoration:none}
-  .btn-call{display:block;background:#0a4a7a;color:white;text-align:center;padding:14px;margin:0 20px 20px;border-radius:50px;font-size:16px;font-weight:bold;text-decoration:none}
+  .btn-call{display:block;background:#0a4a7a;color:white;text-align:center;padding:14px;margin:0 20px 10px;border-radius:50px;font-size:16px;font-weight:bold;text-decoration:none}
+  .btn-email{display:block;background:#fff;color:#0a4a7a;text-align:center;padding:14px;margin:0 20px 20px;border-radius:50px;font-size:16px;font-weight:bold;text-decoration:none;border:2px solid #0a4a7a}
   .btn-book{width:100%;padding:14px;margin-top:15px;background:#25D366;color:white;border:none;border-radius:8px;font-weight:bold;font-size:16px;cursor:pointer}
   .reviews{background:white;margin:0 20px 20px;padding:20px;border-radius:12px}
   .reviews p{font-size:14px;margin-bottom:10px;font-style:italic}
@@ -43,9 +45,10 @@
 <div class="hero">
   <img src="https://via.placeholder.com/300x300?text=David+Adjei" alt="David Adjei">
   <h2>David Adjei</h2>
-  <span class="badge">✓ 5+ Years Experience</span>
+  <span class="badge">✓ Over 20 Years Experience</span>
   <span class="badge">✓ Available 7 Days</span>
   <p style="margin-top:10px">All kinds of plumbing work - Houses, Shops, Estates & Offices</p>
+  <p style="margin-top:8px;font-weight:bold;color:#0a4a7a">Borehole Drilling • Water Treatment • Plumbing</p>
 </div>
 
 <div class="services">
@@ -53,11 +56,12 @@
   <div class="card"><span>🚽</span><h3>WC & Bathroom</h3><p>Toilet, shower, basin install</p></div>
   <div class="card"><span>🔥</span><h3>Water Heater</h3><p>Installation & repair</p></div>
   <div class="card"><span>💧</span><h3>Borehole & Pump</h3><p>Polytank, pump setup</p></div>
+  <div class="card"><span>⛏️</span><h3>Borehole Drilling</h3><p>Full drilling & installation</p></div>
+  <div class="card"><span>💦</span><h3>Water Treatment</h3><p>Filtration & clean water</p></div>
   <div class="card"><span>🏠</span><h3>Full House Piping</h3><p>New building & renovation</p></div>
   <div class="card"><span>🛠️</span><h3>Blocked Pipes</h3><p>Drain & sewer unblocking</p></div>
 </div>
 
-<!-- PRICE ESTIMATOR -->
 <div class="box">
   <h3>Quick Price Estimator</h3>
   <label>What do you need?</label>
@@ -78,31 +82,27 @@
   <button onclick="calculate()" style="width:100%;padding:12px;margin-top:12px;background:#0a4a7a;color:white;border:none;border-radius:8px;font-weight:bold">Check Price</button>
 </div>
 
-<!-- BOOKING FORM - NEW -->
 <div class="box" style="border:2px solid #25D366">
   <h3>📅 Book David for a Date</h3>
   <p style="font-size:13px;color:#666">Fill this form, it will send to David on WhatsApp.</p>
-
   <label>Your Name *</label>
   <input type="text" id="bName" placeholder="e.g. Ama Serwaa">
-
   <label>Your Phone Number *</label>
   <input type="tel" id="bPhone" placeholder="e.g. 024 123 4567">
-
   <label>What work do you need? *</label>
   <select id="bService">
     <option>Fix Leaking Pipe</option>
     <option>Install WC / Toilet</option>
     <option>Install Water Heater</option>
     <option>Full House Piping</option>
+    <option>Borehole Drilling</option>
+    <option>Water Treatment</option>
     <option>Borehole & Pump Setup</option>
     <option>Blocked Pipe / Drain</option>
     <option>Other - I will explain</option>
   </select>
-
   <label>Preferred Date *</label>
   <input type="date" id="bDate">
-
   <label>Preferred Time *</label>
   <select id="bTime">
     <option>Morning (7am - 11am)</option>
@@ -110,13 +110,10 @@
     <option>Evening (4pm - 7pm)</option>
     <option>Emergency - Come Now</option>
   </select>
-
   <label>Your Location / Address *</label>
   <input type="text" id="bLocation" placeholder="e.g. Dansoman, Near Keep Fit">
-
   <label>Describe the problem (optional)</label>
   <textarea id="bDesc" rows="3" placeholder="e.g. Water is leaking under my sink..."></textarea>
-
   <button class="btn-book" onclick="bookNow()">Book on WhatsApp →</button>
   <p style="font-size:12px;color:#888;text-align:center;margin-top:8px">After you click, WhatsApp will open with all your details ready. Just press Send.</p>
 </div>
@@ -128,13 +125,16 @@
   <p>"Affordable and honest. I recommend him." - Kofi, Kaneshie</p>
 </div>
 
-<!-- REPLACE 233550000000 WITH DAVID'S REAL NUMBER -->
-<a class="btn-whatsapp" href="https://wa.me/233550000000?text=Hello%20David,%20I%20found%20your%20website.%20I%20need%20a%20plumber.">Chat David on WhatsApp 💬</a>
-<a class="btn-call" href="tel:+233550000000">📞 Call David Now</a>
+<a class="btn-whatsapp" href="https://wa.me/233244993997?text=Hello%20David,%20I%20found%20your%20website.%20I%20need%20a%20plumber.">Chat David on WhatsApp 💬 - 024 499 3997</a>
+<a class="btn-call" href="tel:+233244833576">📞 Call 024 483 3576</a>
+<a class="btn-call" href="tel:+233244993997">📞 Call 024 499 3997</a>
+<a class="btn-email" href="mailto:plumbnet10@gmail.com">✉️ Email: plumbnet10@gmail.com</a>
 
 <footer>
   David Adjei Plumbing Services • Accra, Ghana<br>
-  Working Hours: Mon - Sat 7am - 7pm • Sun Emergency Only
+  PlumbNet • Over 20 Years Experience<br>
+  Working Hours: Mon - Sat 7am - 7pm • Sun Emergency Only<br>
+  Email: plumbnet10@gmail.com
 </footer>
 
 <script>
@@ -146,7 +146,6 @@ function calculate(){
   result.style.display = 'block';
   result.innerText = 'Estimated: GH¢' + total + ' - GH¢' + (total + 150) + ' (Final price after inspection)';
 }
-
 function bookNow(){
   let name = document.getElementById('bName').value;
   let phone = document.getElementById('bPhone').value;
@@ -155,15 +154,11 @@ function bookNow(){
   let time = document.getElementById('bTime').value;
   let location = document.getElementById('bLocation').value;
   let desc = document.getElementById('bDesc').value;
-
   if(!name || !phone || !date || !location){
     alert('Please fill Name, Phone, Date and Location');
     return;
   }
-
-  // CHANGE THIS NUMBER TO DAVID'S REAL NUMBER
-  let davidNumber = '233550000000';
-
+  let davidNumber = '233244993997';
   let message = `Hello David, I want to book plumbing work.%0A%0A` +
   `Name: ${name}%0A` +
   `Phone: ${phone}%0A` +
@@ -172,7 +167,6 @@ function bookNow(){
   `Time: ${time}%0A` +
   `Location: ${location}%0A` +
   `Details: ${desc}`;
-
   window.open(`https://wa.me/${davidNumber}?text=${message}`, '_blank');
 }
 </script>
